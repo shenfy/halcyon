@@ -1,5 +1,5 @@
 var USE_LOCAL_CONFIG = false;
-var configDataUri = 'https://halcyon.freakified.net/';
+var configDataUri = 'https://shenfy.github.io/halcyon/';
 var configLocalUri = 'http://10.25.219.23:3000/index.html';
 
 var SunCalc = require('./suncalc');
